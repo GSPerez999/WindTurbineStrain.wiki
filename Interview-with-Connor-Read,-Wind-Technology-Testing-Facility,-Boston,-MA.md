@@ -28,6 +28,7 @@ Methods
 * Most damage and failure is seen in the first 1/3 of the blade
 * Damage is almost always seen as breakages along the seamlines where the halves and web are bonded, or in ply drop zones. Almost never in webs.
 * All equipment attached to the blades must be bonded with adhesive. Any holes or attach points other than adhesive would be a serious blade failure risk.
+
 **Other Comments**
 * Technician’s impression is that adding embedded sensors to turbines in the field would be very useful. Most systems are inspected visually by robots, drones, or in person technicians, all of which is expensive. Issues are not often spotted until they are serious (can see cracks in/though paint). Very little data driven reference for conditions.
 Off the shelf systems capable of attaching sensors to software are very expensive. Custom PCB for cheaper intermediary processing is desired if such a system is used.
