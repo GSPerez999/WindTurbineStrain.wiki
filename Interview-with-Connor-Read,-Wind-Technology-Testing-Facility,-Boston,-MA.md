@@ -1,6 +1,7 @@
 Summary of a Visit of the [WTTC](https://www.masscec.com/masscec-focus/offshore-wind/wind-technology-testing-center-wttc) and Interviews with Technician, Connor Read:
 
 Interviewed by: Ada Aster, Gabriel Perez, and Elijah Sleasman
+Date: 21 February 2025
 
 **Confidentiality**
 * Statistics, appearance, design, and any other attributes of wind turbine blades (sent in by clients) are confidential. General details about the test facility and methods are okay to discuss and present. 
