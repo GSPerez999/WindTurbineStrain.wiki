@@ -5,6 +5,8 @@ Interviewed by: Ada Aster, Gabriel Perez, and Elijah Sleasman
 **Confidentiality**
 * Statistics, appearance, design, and any other attributes of wind turbine blades (sent in by clients) are confidential. General details about the test facility and methods are okay to discuss and present. 
 Methods
+
+**Testing Methods**
 * Generally, operation involves attaching strain gauges and accelerometers to the blade as well as stress and force sensors in the actuators to measure basic parameters during testing that can be passed to software for processing. Frequency analysis, break detection, fatigue analysis, limiters, etc.
   * Some Tests include horizontal, vertical, and biaxial dynamic testing, static deflection testing, and ultimate strength testing. Results are often inspected visually from the outside and inside.
 * Number of Sensors
@@ -14,7 +16,7 @@ Methods
   * Spans every 1-2 meters, up to ~300 strain sensors
   * "Rosettes on the panels"
 * Sensor resolution ~1um/m or less
-* Ideal precision of strain gauge reading would be about 0.5 microstrain
+* Ideal precision of strain gauge reading would be about 0.5 microstrain (#)
 * Samples are taken as 2/s or 100/s
 * Calibration: Get a 0 (just weight of the blade), **and a known load**
 * Sensors connect directly to panels via analog connection with 2 "normal wires" 
@@ -32,3 +34,5 @@ Methods
 **Other Comments**
 * Technician’s impression is that adding embedded sensors to turbines in the field would be very useful. Most systems are inspected visually by robots, drones, or in person technicians, all of which is expensive. Issues are not often spotted until they are serious (can see cracks in/though paint). Very little data driven reference for conditions.
 Off the shelf systems capable of attaching sensors to software are very expensive. Custom PCB for cheaper intermediary processing is desired if such a system is used.
+
+(#) denotes information received at a later date through further communication via email
